@@ -172,3 +172,5 @@ footer{padding-block:42px;background:#183f35}
  .contact-actions .button{width:100%}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+.brand-mark svg{width:25px;height:25px;display:block}
