@@ -3,104 +3,86 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Guest reviews and memories from Mitti & Miles in Uttarakhand.">
-<title>Guest Reviews | Mitti & Miles</title>
+<meta name="description" content="Guest reviews and memories from Mitti &amp; Miles in Uttarakhand.">
+<meta name="theme-color" content="#183f35">
+<title>Guest Reviews | Mitti &amp; Miles</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 <style>
-:root{--forest:#103e30;--cream:#f7f4ec;--sage:#e6ebe1;--ink:#263c32;--muted:#64766b;--line:#dce2d7}
-*{box-sizing:border-box}
-html{background:var(--cream);scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",Arial,Helvetica,sans-serif}
-header{padding:20px 5%;display:flex;justify-content:center;background:#fffdf8;border-bottom:1px solid #203b3012}
-.brand{font:600 1.35rem "Playfair Display",Georgia,serif;color:var(--forest);text-decoration:none}
-main{max-width:1100px;margin:0 auto;padding:34px 24px 52px}
-.review-row{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
-.review-row:first-child{padding-top:8px}
-.guest-profile{width:100%;max-width:300px}
-.guest-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:15px;background:#e0e5dc;box-shadow:0 10px 28px #20352d12}
-.guest-name{font:700 1.25rem/1.3 "DM Sans",Arial,sans-serif;color:var(--forest);margin:15px 2px 0}
-.review-content{padding:10px 0}
-.review-label{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 13px}
-.review-text{font:400 clamp(1.02rem,1.5vw,1.17rem)/1.85 "DM Sans",Arial,sans-serif;color:#35493e;margin:0}
-.review-title{font:600 1rem "DM Sans",Arial,sans-serif;color:var(--forest);margin:15px 0 0}
-@media(max-width:680px){main{padding:20px 18px 38px}.review-row{grid-template-columns:1fr;gap:18px;padding:26px 0}.guest-profile{max-width:100%;display:grid;grid-template-columns:100px 1fr;align-items:center;gap:16px}.guest-photo{width:100px;height:120px;aspect-ratio:auto;border-radius:12px}.guest-name{margin:0;font-size:1.15rem}.review-content{padding:0}.review-text{font-size:1rem}}
+.reviews-hero{padding:76px 7vw 58px;text-align:center;background:#e9dfcf}
+.reviews-hero .eyebrow{margin-bottom:14px}
+.reviews-hero h1{font:500 clamp(2.9rem,6vw,5.4rem)/1 "Playfair Display",serif;color:#183f35;margin:0 0 18px;letter-spacing:-.035em}
+.reviews-hero h1 em{color:#bd7652}
+.reviews-hero p:last-child{max-width:650px;margin:0 auto;color:#66736b;line-height:1.8}
+.reviews-main{max-width:1120px;margin:0 auto;padding:38px 7vw 80px}
+.review-row{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(30px,5vw,72px);align-items:center;padding:38px 0;border-bottom:1px solid rgba(19,35,28,.13)}
+.review-row:first-child{padding-top:10px}
+.guest-profile{display:flex;flex-direction:column;align-items:center;text-align:center}
+.guest-photo{display:block;width:170px;height:170px;aspect-ratio:1;object-fit:cover;border-radius:50%;background:#e0e5dc;box-shadow:0 12px 30px rgba(24,63,53,.14);border:5px solid #fff}
+.guest-name{font:700 1.12rem/1.35 "DM Sans",sans-serif;color:#183f35;margin:16px 0 0}
+.review-content{padding:8px 0}
+.review-label{font-size:.68rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:#bd7652;margin:0 0 12px}
+.review-text{font:400 clamp(1rem,1.35vw,1.12rem)/1.85 "DM Sans",sans-serif;color:#45534a;margin:0}
+.review-title{font:600 .9rem "DM Sans",sans-serif;color:#183f35;margin:15px 0 0}
+.reviews-back{text-align:center;padding:0 20px 70px}
+.reviews-back a{display:inline-flex;align-items:center;gap:8px;background:#183f35;color:#fff;padding:13px 22px;border-radius:999px;font-size:.86rem;font-weight:700}
+@media(max-width:700px){
+ .reviews-hero{padding:60px 7vw 45px}
+ .reviews-main{padding:24px 7vw 55px}
+ .review-row{grid-template-columns:1fr;gap:18px;padding:28px 0}
+ .guest-profile{flex-direction:row;justify-content:flex-start;text-align:left;gap:16px}
+ .guest-photo{width:88px;height:88px;border-width:3px;flex:0 0 88px}
+ .guest-name{margin:0;font-size:1.05rem}
+ .review-content{padding:0}
+ .review-text{font-size:.98rem;line-height:1.8}
+}
 </style>
 </head>
 <body>
-<header><a class="brand" href="index.html">Mitti & Miles</a></header>
-<main aria-label="Guest reviews">
+<div class="top-strip">Rooted in culture. Driven by curiosity. <span>•</span> Real people. Real stories.</div>
+<header class="nav" id="top">
+<a class="brand" href="index.html#home" aria-label="Mitti & Miles home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><path d="M4 29 16 11l6 9 4-6 10 15H4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 29h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="29" cy="9" r="3" fill="currentColor"/></svg></span><span><strong>Mitti &amp; Miles</strong><small>Rooted in culture. Driven by curiosity.</small></span></a>
+<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav class="nav-links"><a href="index.html#experiences">Experiences</a><a href="index.html#machhor">Machhor</a><a href="hosts.html">Meet Your Hosts</a><a href="gallery.html">Gallery</a><a href="reviews.html" aria-current="page">Guest Reviews</a><a href="index.html#contact">Contact</a></nav>
+<a class="nav-cta" href="https://wa.me/918587080086?text=Hi%20Mitti%20%26%20Miles,%20I'd%20like%20to%20know%20more%20about%20the%20Machhor%20experience." target="_blank" rel="noopener">Let's Talk ↗</a>
+</header>
+<main>
+<section class="reviews-hero"><p class="eyebrow">KIND WORDS FROM OUR GUESTS</p><h1>Stories that stay<br><em>long after the journey.</em></h1><p>Every visit leaves us with a memory. Here are a few words from the people who have shared a little time with us in the hills.</p></section>
+<div class="reviews-main" aria-label="Guest reviews">
 <article class="review-row" id="review-ravi-sharma">
-  <div class="guest-profile">
-    <img class="guest-photo" src="ravi-sharma.jpg" alt="Ravi Sharma" loading="lazy">
-    <h2 class="guest-name">Ravi Sharma</h2>
-  </div>
-  <div class="review-content">
-    <p class="review-label">Guest review</p>
-    <blockquote class="review-text">Coming from Haryana, I've always been fascinated by mountains. I've travelled to Himachal Pradesh quite a few times, but visiting Uttarakhand gave me a completely different feeling. There is something special about these mountains — the peaceful surroundings, the beautiful landscapes, the warmth of the people, and the richness of the local culture. What makes the experience memorable is not just the scenery, but the hospitality and the simplicity of life here. It's a place that makes you slow down, connect with nature, and appreciate the little things. Uttarakhand has definitely found a special place in my heart.</blockquote>
-    <p class="review-title">A different feeling in the mountains</p>
-  </div>
+  <div class="guest-profile"><img class="guest-photo" src="ravi-sharma.jpg" alt="Ravi Sharma" loading="lazy"><h2 class="guest-name">Ravi Sharma</h2></div>
+  <div class="review-content"><p class="review-label">Guest review</p><blockquote class="review-text">Coming from Haryana, I've always been fascinated by mountains. I've travelled to Himachal Pradesh quite a few times, but visiting Uttarakhand gave me a completely different feeling. There is something special about these mountains — the peaceful surroundings, the beautiful landscapes, the warmth of the people, and the richness of the local culture. What makes the experience memorable is not just the scenery, but the hospitality and the simplicity of life here. It's a place that makes you slow down, connect with nature, and appreciate the little things. Uttarakhand has definitely found a special place in my heart.</blockquote><p class="review-title">A different feeling in the mountains</p></div>
 </article>
 <article class="review-row" id="review-monica-malkotia">
-  <div class="guest-profile">
-    <img class="guest-photo" src="monica-malkotia.jpg" alt="Monica Malkotia" loading="lazy">
-    <h2 class="guest-name">Monica Malkotia</h2>
-  </div>
-  <div class="review-content">
-    <p class="review-label">Guest review</p>
-    <blockquote class="review-text">What a beautiful experience! The stunning mountain views, peaceful surroundings, and refreshing atmosphere made this stay truly special. Waking up surrounded by nature and enjoying the beauty of Uttarakhand was an absolute delight. What made it even better was the warm hospitality and welcoming environment. It felt less like visiting a destination and more like being at home in the mountains. A wonderful place for anyone looking to escape the city's hustle and reconnect with nature.</blockquote>
-    <p class="review-title">Views, nature &amp; warm hospitality</p>
-  </div>
+  <div class="guest-profile"><img class="guest-photo" src="monica-malkotia.jpg" alt="Monica Malkotia" loading="lazy"><h2 class="guest-name">Monica Malkotia</h2></div>
+  <div class="review-content"><p class="review-label">Guest review</p><blockquote class="review-text">What a beautiful experience! The stunning mountain views, peaceful surroundings, and refreshing atmosphere made this stay truly special. Waking up surrounded by nature and enjoying the beauty of Uttarakhand was an absolute delight. What made it even better was the warm hospitality and welcoming environment. It felt less like visiting a destination and more like being at home in the mountains. A wonderful place for anyone looking to escape the city's hustle and reconnect with nature.</blockquote><p class="review-title">Views, nature &amp; warm hospitality</p></div>
 </article>
 <article class="review-row" id="review-malvika-thakur">
-  <div class="guest-profile">
-    <img class="guest-photo" src="malvika-thakur.jpg" alt="Malvika Thakur" loading="lazy">
-    <h2 class="guest-name">Malvika Thakur</h2>
-  </div>
-  <div class="review-content">
-    <p class="review-label">Guest review</p>
-    <blockquote class="review-text">Nestled amidst Uttarakhand’s resplendent hills, this enchanting retreat offered us a sublime confluence of breathtaking vistas, profound tranquillity, and nature’s unadulterated splendour. The host’s gracious warmth rendered the experience all the more delightful, making it a haven one departs from with a grateful heart and an earnest yearning to return.</blockquote>
-    <p class="review-title">A haven in the hills</p>
-  </div>
+  <div class="guest-profile"><img class="guest-photo" src="malvika-thakur.jpg" alt="Malvika Thakur" loading="lazy"><h2 class="guest-name">Malvika Thakur</h2></div>
+  <div class="review-content"><p class="review-label">Guest review</p><blockquote class="review-text">Nestled amidst Uttarakhand’s resplendent hills, this enchanting retreat offered us a sublime confluence of breathtaking vistas, profound tranquillity, and nature’s unadulterated splendour. The host’s gracious warmth rendered the experience all the more delightful, making it a haven one departs from with a grateful heart and an earnest yearning to return.</blockquote><p class="review-title">A haven in the hills</p></div>
 </article>
 <article class="review-row" id="review-tracy-mozhui">
-  <div class="guest-profile">
-    <img class="guest-photo" src="tracy-mozhui.jpg" alt="Tracy Mozhui" loading="lazy">
-    <h2 class="guest-name">Tracy Mozhui</h2>
-  </div>
-  <div class="review-content">
-    <p class="review-label">Guest review</p>
-    <blockquote class="review-text">Had a wonderful time at this beautiful retreat in Uttarakhand. The peaceful surroundings, fresh mountain air, and stunning views made the whole experience so refreshing. It's the perfect place to escape busy city life and reconnect with nature. Everything about the atmosphere felt lovely and relaxing, making it a memorable getaway. Would definitely love to visit again!</blockquote>
-    <p class="review-title">A refreshing escape</p>
-  </div>
+  <div class="guest-profile"><img class="guest-photo" src="tracy-mozhui.jpg" alt="Tracy Mozhui" loading="lazy"><h2 class="guest-name">Tracy Mozhui</h2></div>
+  <div class="review-content"><p class="review-label">Guest review</p><blockquote class="review-text">Had a wonderful time at this beautiful retreat in Uttarakhand. The peaceful surroundings, fresh mountain air, and stunning views made the whole experience so refreshing. It's the perfect place to escape busy city life and reconnect with nature. Everything about the atmosphere felt lovely and relaxing, making it a memorable getaway. Would definitely love to visit again!</blockquote><p class="review-title">A refreshing escape</p></div>
 </article>
 <article class="review-row" id="review-shubham-dimri">
-  <div class="guest-profile">
-    <img class="guest-photo" src="shubham-dimri.jpg" alt="Shubham Dimri" loading="lazy">
-    <h2 class="guest-name">Shubham Dimri</h2>
-  </div>
-  <div class="review-content">
-    <p class="review-label">Guest review</p>
-    <blockquote class="review-text">I recently had the chance to visit this beautiful retreat in Uttarakhand, and I must say, it was such a lovely experience. Surrounded by nature and away from the noise and chaos of city life, the place has a peaceful and refreshing atmosphere. The beautiful surroundings, fresh mountain air, and calm environment make it a perfect getaway for anyone looking to relax and unwind.
+  <div class="guest-profile"><img class="guest-photo" src="shubham-dimri.jpg" alt="Shubham Dimri" loading="lazy"><h2 class="guest-name">Shubham Dimri</h2></div>
+  <div class="review-content"><p class="review-label">Guest review</p><blockquote class="review-text">I recently had the chance to visit this beautiful retreat in Uttarakhand, and I must say, it was such a lovely experience. Surrounded by nature and away from the noise and chaos of city life, the place has a peaceful and refreshing atmosphere. The beautiful surroundings, fresh mountain air, and calm environment make it a perfect getaway for anyone looking to relax and unwind.
 
 What I loved most was how peaceful and homely the place felt. It's one of those places where you can simply sit back, enjoy nature, and forget about your busy routine for a while.
 
-If you're someone who loves nature, mountains, and a little peace and quiet, I would definitely recommend visiting this retreat. It's a beautiful place to slow down and enjoy the simple things in life. Would love to visit again!</blockquote>
-    <p class="review-title">A place to slow down</p>
-  </div>
+If you're someone who loves nature, mountains, and a little peace and quiet, I would definitely recommend visiting this retreat. It's a beautiful place to slow down and enjoy the simple things in life. Would love to visit again!</blockquote><p class="review-title">A place to slow down</p></div>
 </article>
 <article class="review-row" id="review-mukund-manral">
-  <div class="guest-profile">
-    <img class="guest-photo" src="mukund-manral.jpg" alt="Mukund Manral" loading="lazy">
-    <h2 class="guest-name">Mukund Manral</h2>
-  </div>
-  <div class="review-content">
-    <p class="review-label">Guest review</p>
-    <blockquote class="review-text">A wonderful place to spend time away from the busy city and enjoy the beauty of the mountains. The food, peaceful surroundings, fresh air, and beautiful natural landscape make the experience special. I especially enjoyed the greenery, the local environment, and the opportunity to appreciate nature up close. It's a lovely place to relax, recharge, and enjoy the simple pleasures of life. Definitely worth experiencing for anyone who loves the mountains and the outdoors.</blockquote>
-    <p class="review-title">Good food, beautiful nature &amp; peace</p>
-  </div>
+  <div class="guest-profile"><img class="guest-photo" src="mukund-manral.jpg" alt="Mukund Manral" loading="lazy"><h2 class="guest-name">Mukund Manral</h2></div>
+  <div class="review-content"><p class="review-label">Guest review</p><blockquote class="review-text">A wonderful place to spend time away from the busy city and enjoy the beauty of the mountains. The food, peaceful surroundings, fresh air, and beautiful natural landscape make the experience special. I especially enjoyed the greenery, the local environment, and the opportunity to appreciate nature up close. It's a lovely place to relax, recharge, and enjoy the simple pleasures of life. Definitely worth experiencing for anyone who loves the mountains and the outdoors.</blockquote><p class="review-title">Good food, beautiful nature &amp; peace</p></div>
 </article>
+</div>
+<div class="reviews-back"><a href="index.html">← Back to Mitti &amp; Miles</a></div>
 </main>
+<footer><div class="footer-brand"><strong>Mitti &amp; Miles</strong><span>Rooted in culture. Driven by curiosity.</span></div><div class="footer-links"><a href="index.html#home">Home</a><a href="hosts.html">Hosts</a><a href="gallery.html">Gallery</a><a href="index.html#contact">Contact</a></div><div class="footer-note">© 2026 Mitti &amp; Miles · DigvijayManral.com</div></footer>
+<script src="script.js"></script>
 </body>
 </html>
