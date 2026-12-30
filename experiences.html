@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Experience everyday village life in Machhor, near Bhatrojkhan, Almora. Share food, meet local hosts, explore nature and slow down with Mitti & Miles.">
+<meta name="theme-color" content="#0f3d2e">
+<title>Machhor Village Experience | Mitti & Miles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.experience-hero{min-height:72vh;position:relative;display:flex;align-items:end;color:white;overflow:hidden;background:#153d30}
+.experience-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.experience-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,26,18,.82),rgba(5,26,18,.08) 78%)}
+.experience-hero-copy{position:relative;z-index:1;padding:100px 7vw 75px;max-width:900px}
+.experience-hero h1{font:500 clamp(3.4rem,8vw,7rem)/.98 "Playfair Display",serif;margin:12px 0 22px;letter-spacing:-.04em}
+.experience-hero h1 em{color:#c8df83}
+.experience-hero p:not(.eyebrow){font-size:1.12rem;max-width:650px;color:#f2f4eb;line-height:1.8}
+.eyebrow.light{color:#d5e8a6}
+.experience-overview{display:grid;grid-template-columns:1fr 1fr;gap:clamp(35px,8vw,110px);align-items:center;background:#f1e8d8}
+.experience-overview h2,.section-title{font:500 clamp(2.5rem,5vw,4.6rem)/1.05 "Playfair Display",serif;color:#123d30;letter-spacing:-.035em;margin:0 0 22px}
+.experience-overview h2 em{color:#b56d46}
+.experience-overview p,.experience-copy p{color:#536157;line-height:1.85}
+.overview-note{border-left:3px solid #b56d46;padding:5px 0 5px 20px;margin-top:25px;font-weight:600;color:#28483a}
+.experience-activities{background:#fbf8f0}
+.section-intro{max-width:700px;margin-bottom:45px}
+.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.activity{background:#fff;border:1px solid #e7e1d5;border-radius:18px;overflow:hidden}
+.activity img{width:100%;height:220px;object-fit:cover}
+.activity div{padding:22px}
+.activity h3{font:500 1.55rem "Playfair Display",serif;color:#173d31;margin:0 0 8px}
+.activity p{font-size:.92rem;line-height:1.7;color:#637168;margin:0}
+.format-section{background:#e6ebdf}
+.format-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:38px}
+.format-card{padding:32px;border-radius:20px;background:#fff}
+.format-card .number{font-size:.72rem;letter-spacing:.16em;font-weight:800;color:#9a704c}
+.format-card h3{font:500 2rem "Playfair Display",serif;color:#173d31;margin:10px 0}
+.format-card p,.format-card li{color:#58665c;line-height:1.75}
+.format-card ul{padding-left:20px;margin-bottom:0}
+.format-footnote{font-size:.83rem;color:#5e6c61;margin-top:22px}
+.host-preview{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:35px}
+.host-preview article{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;background:#fff;border-radius:18px;padding:18px}
+.host-preview img{width:150px;height:180px;object-fit:cover;border-radius:12px}
+.host-preview h3{font:500 1.5rem "Playfair Display",serif;color:#173d31;margin:0 0 8px}
+.host-preview p{font-size:.9rem;line-height:1.65;color:#617066;margin:0}
+.host-preview a{display:inline-block;margin-top:12px;font-size:.85rem;font-weight:700;color:#17634b}
+.practical{background:#fff}
+.practical-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.practical-item{padding:24px;border:1px solid #e4e7df;border-radius:16px}
+.practical-item span{font-size:1.35rem}
+.practical-item h3{font:600 1.08rem "DM Sans",sans-serif;color:#173d31;margin:12px 0 6px}
+.practical-item p{font-size:.9rem;line-height:1.7;color:#637168;margin:0}
+.experience-cta{position:relative;text-align:center;color:white;padding:95px 7vw;background:linear-gradient(120deg,#103e30,#285c45)}
+.experience-cta h2{font:500 clamp(2.7rem,5.5vw,4.8rem)/1.05 "Playfair Display",serif;margin:10px auto 18px;max-width:800px}
+.experience-cta p{color:#e4eee5;max-width:620px;margin:0 auto;line-height:1.8}
+.experience-cta .button{margin-top:28px;background:#c8df83;color:#123d30}
+.experience-footer{text-align:center;background:#0f3428;color:#e4eee5;padding:25px;font-size:.88rem}
+.experience-footer a{color:#d1e8a0}
+@media(max-width:800px){.experience-overview{grid-template-columns:1fr}.activity-grid{grid-template-columns:1fr 1fr}.host-preview{grid-template-columns:1fr}.practical-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.experience-hero{min-height:680px}.experience-hero-copy{padding:90px 7vw 55px}.activity-grid,.format-grid,.practical-grid{grid-template-columns:1fr}.activity img{height:230px}.host-preview article{grid-template-columns:110px 1fr;padding:13px;gap:14px}.host-preview img{width:110px;height:145px}}
+</style>
+</head>
+<body>
+<div class="top-strip">Travel differently. Experience deeply. <span>•</span> Real people. Real stories.</div>
+<header class="nav" id="top">
+<a class="brand" href="index.html#home"><span class="brand-mark">⌁</span><span><strong>Mitti & Miles</strong><small>Travel Differently. Experience Deeply.</small></span></a>
+<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav class="nav-links"><a href="index.html#experiences">Experiences</a><a href="index.html#machhor" aria-current="page">Machhor</a><a href="hosts.html">Meet Your Hosts</a><a href="gallery.html">Gallery</a><a href="reviews.html">Guest Reviews</a><a href="index.html#contact">Contact</a></nav>
+<a class="nav-cta" href="https://wa.me/918587080086?text=Hi%20Mitti%20%26%20Miles,%20I'd%20like%20to%20ask%20about%20Machhor." target="_blank" rel="noopener">Let's Talk ↗</a>
+</header>
+<main>
+<section class="experience-hero">
+<img src="hero-machhor.jpeg" alt="Mountain village landscape in Machhor, Uttarakhand">
+<div class="experience-hero-copy"><p class="eyebrow light">THE MITTI & MILES SIGNATURE EXPERIENCE · ALMORA</p><h1>Machhor<br><em>Village Experience</em></h1><p>Trade the usual tourist checklist for a little time in the mountains. Meet local people, share everyday moments, discover village food and experience a slower rhythm of life.</p><div class="hero-actions"><a class="button primary" href="#formats">Explore the experience ↓</a><a class="button glass" href="https://wa.me/918587080086?text=Hi%20Mitti%20%26%20Miles,%20I'd%20like%20to%20enquire%20about%20the%20Machhor%20Village%20Experience." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div><div class="hero-note">⌖ Machhor · near Bhatrojkhan · Almora, Uttarakhand</div></div>
+</section>
+<section class="experience-overview section-pad">
+<div><p class="eyebrow">A PLACE TO SLOW DOWN</p><h2>Not just a stay.<br><em>A little part of local life.</em></h2><p>Machhor is where we invite you to step away from the rush and spend time with a local family. There is no pressure to tick off attractions. Instead, the experience is shaped around simple things: a conversation, a walk, a shared meal, a view from the hills and a glimpse into the routines of village life.</p><p>Come with curiosity. Take part as much or as little as you feel comfortable. Leave with a better sense of the people and place you have visited.</p><div class="overview-note">Small-group experiences, with the pace and details discussed with you before your visit.</div></div>
+<div class="experience-copy"><img src="village-life.jpg" alt="A moment of everyday village life in Machhor" style="width:100%;height:500px;object-fit:cover;border-radius:22px"><p style="font-size:.82rem;margin-top:12px">Everyday moments are at the heart of the Machhor experience.</p></div>
+</section>
+<section class="experience-activities section-pad">
+<div class="section-intro"><p class="eyebrow">WHAT YOUR TIME COULD LOOK LIKE</p><h2 class="section-title">The little things become the big memories.</h2><p>Activities depend on the season, weather and what is happening in the village during your visit. We shape the day around the people, place and your interests.</p></div>
+<div class="activity-grid">
+<article class="activity"><img src="village-life.jpg" alt="Spending time with local people"><div><h3>Be part of village life</h3><p>Spend time with the family, understand daily routines and experience the warmth of a mountain home.</p></div></article>
+<article class="activity"><img src="village-chicken.jpg" alt="Local food prepared in the village"><div><h3>Cook, eat and share</h3><p>Discover local flavours, share a meal and, when possible, join in with preparing food.</p></div></article>
+<article class="activity"><img src="Cow and calf.jpeg" alt="Cow and calf at the village"><div><h3>Meet the animals</h3><p>Get a glimpse of the role animals play in everyday village and farm life.</p></div></article>
+<article class="activity"><img src="machhor-trail.jpg" alt="A trail in the hills around Machhor"><div><h3>Walk the hills</h3><p>Explore the surroundings at an easy pace, take in the views and enjoy the open mountain air.</p></div></article>
+<article class="activity"><img src="Food with View.jpeg" alt="A meal with a mountain view"><div><h3>Enjoy food with a view</h3><p>Make time for a relaxed meal and the simple pleasure of being somewhere different.</p></div></article>
+<article class="activity"><img src="Bua with Tracy hill.jpeg" alt="Guests spending time with a local host"><div><h3>Meet the people</h3><p>Listen to stories, ask questions and connect with the people who make Machhor what it is.</p></div></article>
+</div>
+</section>
+<section class="format-section section-pad" id="formats">
+<p class="eyebrow">MAKE IT YOURS</p><h2 class="section-title">A day, or a little longer.</h2>
+<p style="max-width:700px;color:#58665c;line-height:1.8">Choose the time you have available. We can discuss a shorter visit or a more unhurried stay, depending on dates, group size and host availability.</p>
+<div class="format-grid">
+<article class="format-card"><div class="number">01 · DAY VISIT</div><h3>A taste of village life</h3><p>For travellers who want to spend a meaningful day in Machhor and get a feel for the place.</p><ul><li>Meet your local hosts</li><li>Spend time around the village and its surroundings</li><li>Share a meal and conversations</li><li>Explore activities possible on the day</li></ul></article>
+<article class="format-card"><div class="number">02 · OVERNIGHT / TWO-DAY</div><h3>Stay a little. Connect a little more.</h3><p>For those who would rather slow down and give the experience more room to unfold.</p><ul><li>More time with the host family</li><li>Explore village and nature activities at an easy pace</li><li>Enjoy shared food and unhurried conversations</li><li>Discuss stay arrangements before confirming</li></ul></article>
+</div>
+<p class="format-footnote">These are suggested experience formats, not fixed packages. Activities, meals and any overnight accommodation must be confirmed with the host before booking. Pricing is shared after we understand your dates and group size.</p>
+</section>
+<section class="experience-activities section-pad">
+<p class="eyebrow">THE PEOPLE YOU'LL MEET</p><h2 class="section-title">A warm welcome makes the journey.</h2>
+<div class="host-preview">
+<article><img src="dinesh-kadakoti.jpg" alt="Dinesh Singh Kadakoti"><div><h3>Dinesh Singh Kadakoti</h3><p>A chef with experience in Indian, Continental and Chinese cuisines, who chose to return to the mountains and family life.</p><a href="hosts.html">Meet Dinesh and read more ↗</a></div></article>
+<article><img src="hari-kadakoti.jpg" alt="Hari Kadakoti"><div><h3>Hari Kadakoti</h3><p>The heart of the home — hardworking, independent and deeply connected to the rhythms of village life.</p><a href="hosts.html">Meet Hari and read more ↗</a></div></article>
+</div>
+</section>
+<section class="practical section-pad">
+<p class="eyebrow">BEFORE YOU ENQUIRE</p><h2 class="section-title">A few useful things to know.</h2>
+<div class="practical-grid">
+<article class="practical-item"><span>📍</span><h3>Where is Machhor?</h3><p>Machhor is near Bhatrojkhan in the Almora region of Uttarakhand. We'll share practical directions when discussing your visit.</p></article>
+<article class="practical-item"><span>🗓️</span><h3>When can I visit?</h3><p>Share your preferred dates. We'll check with the hosts and discuss what is possible for that time of year.</p></article>
+<article class="practical-item"><span>👣</span><h3>Who is it for?</h3><p>Curious travellers, friends, couples and small groups who enjoy local culture, nature and genuine conversations.</p></article>
+<article class="practical-item"><span>💬</span><h3>How do I book?</h3><p>Send an enquiry with your dates and group size. We'll discuss the experience, availability and cost with you.</p></article>
+<article class="practical-item"><span>🏡</span><h3>Can I stay overnight?</h3><p>Ask us about current stay arrangements. Overnight availability and details need to be confirmed before booking.</p></article>
+<article class="practical-item"><span>🍲</span><h3>What about meals?</h3><p>Let us know your food preferences or dietary needs when enquiring so we can discuss arrangements in advance.</p></article>
+</div>
+</section>
+<section class="experience-cta"><p class="eyebrow light">YOUR MACHHOR STORY STARTS HERE</p><h2>Come curious.<br>Leave connected.</h2><p>Tell us when you would like to visit, how many people are coming and what you would love to experience. We'll take it from there.</p><a class="button" href="https://wa.me/918587080086?text=Hi%20Mitti%20%26%20Miles,%20I'm%20interested%20in%20the%20Machhor%20Village%20Experience.%20My%20preferred%20dates%20are%20____%20and%20our%20group%20size%20is%20____." target="_blank" rel="noopener">Plan your Machhor visit ↗</a></section>
+</main>
+<footer class="experience-footer">Mitti & Miles · Machhor, near Bhatrojkhan, Almora, Uttarakhand · <a href="mailto:digvijaymanral@gmail.com">digvijaymanral@gmail.com</a> · <a href="index.html">Back to home</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
